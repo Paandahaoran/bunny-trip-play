@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 166">
+<defs>
+<linearGradient id="night" x2=".3" y2="1"><stop stop-color="#b3c9df"/><stop offset=".3" stop-color="#455368"/><stop offset=".75" stop-color="#13213a"/><stop offset="1" stop-color="#060d18"/></linearGradient>
+<linearGradient id="steel" x2=".95" y2=".23"><stop stop-color="#6a7688"/><stop offset=".2" stop-color="#fff"/><stop offset=".4" stop-color="#cad8e6"/><stop offset=".65" stop-color="#556679"/><stop offset=".96" stop-color="#142539"/><stop offset="1" stop-color="#6fe7ff"/></linearGradient>
+<radialGradient id="ice" cx=".29" cy=".14" r=".81"><stop stop-color="#d6faff"/><stop offset=".45" stop-color="#61a6c9"/><stop offset=".85" stop-color="#164064"/><stop offset="1" stop-color="#03263d"/></radialGradient>
+<linearGradient id="bowl" x2=".3" y2="1"><stop stop-color="#162537"/><stop offset=".7" stop-color="#607c9c"/><stop offset="1" stop-color="#d8f7ff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#dfff9e"/><stop offset=".18" stop-color="#baff00" stop-opacity=".5"/><stop offset="1" stop-color="#aaff01" stop-opacity="0"/></radialGradient>
+<g id="crater"><ellipse rx="13" ry="5" stroke="#d0e5ff" fill="url(#bowl)" stroke-width="1.1"/><path d="M-11 2Q-9-5 10-2Q2-7-11 0" fill="#071829"/></g>
+<pattern id="panel" width="8" height="7" patternUnits="userSpaceOnUse"><rect width="8" height="7" fill="#234e80" stroke="#adf9ff" stroke-width=".8"/></pattern>
+</defs>
+<path d="M4 102L18 84 31 83 59 73 89 78 109 75 121 84 146 89 161 109 151 128 133 135 117 150 86 158 59 145 41 148 16 129Z" fill="url(#night)"/>
+<path d="M4 102L18 84 31 83 59 73 89 78 109 75 121 84 146 89 161 109 133 115 112 127 82 123 52 128 16 116Z" fill="#899bb5"/>
+<path d="M4 102L18 84 59 73 89 78 109 75 121 84 146 89 114 87 110 81 93 89 72 79 28 89Z" fill="#d7ecff"/>
+<path d="M5 103L41 147 16 129M58 144L52 128 82 123 72 155M113 127L161 109 151 128 133 135 147 119M27 121L49 124 49 137M113 127L117 150 103 154" fill="#071928" opacity=".64"/>
+<path d="M18 98L52 89 129 88 151 100 119 108 85 110 50 114Z" fill="#415670"/>
+<use href="#crater" transform="translate(100 116)"/><use href="#crater" transform="translate(31 109) scale(.66)"/><use href="#crater" transform="translate(139 103) scale(.4)"/>
+<path d="M117 91V55M111 91H123" stroke="#ebf4ff" stroke-width="3"/>
+<path d="M117 68L133 64 144 71 126 75Z" fill="#345265"/>
+<path d="M114 51L146 58 139 74 106 67Z" fill="url(#panel)" stroke="#fff" stroke-width="1.6"/>
+<path d="M50 95V63L66 58 92 71V94L77 102Z" fill="url(#steel)" stroke="#1c3855"/>
+<ellipse cx="71" cy="93" rx="24" ry="8" fill="url(#steel)"/>
+<path d="M51 89Q72 96 91 88V94Q74 101 51 94Z" fill="#152d45"/>
+<path d="M51 91Q72 98 91 90" fill="none" stroke="#91ecff" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M62 85L73 68L87 85Z" fill="#213349"/>
+<circle cx="72" cy="77" r="8" fill="url(#steel)"/><circle cx="72" cy="77" r="4" fill="#162735"/>
+<g transform="translate(70 50) rotate(-32)">
+<path d="M-41 0Q-34 34 0 34Q34 34 41 0Z" fill="url(#steel)" stroke="#77bec5"/>
+<path d="M-28 2Q-24 27 0 34M-12 2Q-11 29 0 34M12 2Q11 29 0 34M28 2Q24 27 0 34" fill="none" stroke="#2f3c514d" stroke-width="2"/>
+<ellipse rx="41" ry="14" fill="url(#bowl)" stroke="#f2ffff" stroke-width="3"/>
+<ellipse cy="4" rx="23" ry="7" fill="#123153" stroke="#60d7ee"/>
+<path d="M-30 6L0-26 31 6M0 10V-26" fill="none" stroke="#e4f6ff" stroke-width="2.6"/>
+<rect x="-5" y="-31" width="10" height="15" rx="3" fill="url(#steel)"/>
+<circle cy="-32" r="18" fill="url(#glow)"/><circle cy="-32" r="4" fill="#deff78"/>
+</g>
+<path d="M17 103V65" stroke="#e5f3ff" stroke-width="2.3"/><path d="M18 65Q29 60 38 67L35 81Q25 75 18 80Z" fill="#bfff32"/><path d="M27 65Q27 71 21 72Q27 72 27 78Q27 72 33 72Q27 71 27 65" fill="#050b0f"/>
+<g fill="url(#steel)"><path d="M119 107L123 99 130 105 129 109Z"/><path d="M37 120L39 113 49 114 52 119Z"/><path d="M60 112L64 104 70 110 69 114Z"/></g>
+</svg>
